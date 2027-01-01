@@ -10,6 +10,7 @@ Now I'm a full-time cybersecurity student at the SANS Technology Institute. So f
 
 ## Certifications
 
+- GIAC Python Coder (GPYC)
 - GIAC Certified Incident Handler (GCIH)
 - GIAC Security Essentials (GSEC)
 - GIAC Foundational Cybersecurity Technologies (GFACT)
